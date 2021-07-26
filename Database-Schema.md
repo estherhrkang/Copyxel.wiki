@@ -8,16 +8,14 @@
 |email          |string   |not null, unique     |
 |hashed_password|string   |not null             |
 |profile_img    |string   |not null             |
-|created_at     |datetime |not null             |
-|updated_at     |datetime |not null             |
 
 ## Drawings
 |column name    |data type|details              |
 |---------------|---------|---------------------|
 |id             |integer  |not null, primary key|
 |title          |string   |not null             |
-|path           |string   |not null             |
-|userId         |string   |not null, foreign key|
+|line           |string   |not null             |
+|public         |boolean  |not null             |
 |created_at     |datetime |not null             |
 |updated_at     |datetime |not null             |
 
@@ -25,23 +23,12 @@
 |column name    |data type|details              |
 |---------------|---------|---------------------|
 |id             |integer  |not null, primary key|
-|userId         |string   |not null, foreign key|
-|drawingId      |string   |not null, foreign key|
-|created_at     |datetime |not null             |
-|updated_at     |datetime |not null             |
+|user_id        |string   |not null, foreign key|
+|drawing_id     |string   |not null, foreign key|
 
-## SharedDrawings
+## Users_Drawings
 |column name    |data type|details              |
 |---------------|---------|---------------------|
 |id             |integer  |not null, primary key|
-|userId         |string   |not null, foreign key|
-|drawingId      |string   |not null, foreign key|
-|created_at     |datetime |not null             |
-|updated_at     |datetime |not null             |
-
-## Viewers
-|column name    |data type|details              |
-|---------------|---------|---------------------|
-|id             |integer  |not null, primary key|
-|userId         |string   |not null, foreign key|
-|sharedDrawingId|string   |not null, foreign key|
+|user_id        |string   |not null, foreign key|
+|drawing_id     |string   |not null, foreign key|
