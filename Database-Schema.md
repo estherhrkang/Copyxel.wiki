@@ -7,7 +7,7 @@
 |username       |string   |not null, unique     |
 |email          |string   |not null, unique     |
 |hashed_password|string   |not null             |
-|profile_img    |string   |                     |
+|profile_img    |string   |not null             |
 |created_at     |datetime |not null             |
 |updated_at     |datetime |not null             |
 
