@@ -1,4 +1,4 @@
-### Welcome to the copycat wiki!
+### Welcome to the Copycat wiki!
 
 * [Database Schema](https://github.com/estherhrkang/copycat/wiki/Database-Schema)
 * [MVP Feature List](https://github.com/estherhrkang/copycat/wiki/MVP-Feature-List)
