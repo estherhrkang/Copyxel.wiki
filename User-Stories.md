@@ -16,11 +16,10 @@
 - This page displays the initial drawing and the user's drawing side-by-side.
 - User can make the result be public or private.
 
-# Favorites Page
+# Accounts Page
+## Favorites Page
 - This page displays all the drawings the user has marked as favorite.
-
-# History Page
+## History Page
 - This page displays all the drawings the user has created.
-
-# Profile Page
+## Profile Page
 - User can edit the information or delete the account.
