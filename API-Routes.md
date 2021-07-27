@@ -1,0 +1,26 @@
+
+# Backend Routes
+
+## Users
+```GET /api/users```
+- Returns the information for all users
+
+```GET /api/users/:id```
+- Returns the information for one user
+
+## Sessions
+```GET /api/auth```
+- Returns the information for the logged in user
+
+```POST /api/auth```
+- Registers/log in a user
+
+```DELETE /api/users/:id/session```
+- Log out a user
+
+## Drawings
+GET /api/drawings
+GET /api/drawings/:id
+POST /api/drawings
+DELETE /api/drawings/:id
+
