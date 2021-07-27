@@ -24,7 +24,7 @@
 |user_id        |string   |not null, foreign key|
 |drawing_id     |string   |not null, foreign key|
 
-## Usersdrawings
+## Users_drawings
 |column name    |data type|details              |
 |---------------|---------|---------------------|
 |id             |integer  |not null, primary key|
