@@ -14,7 +14,7 @@
 |---------------|---------|---------------------|
 |id             |integer  |not null, primary key|
 |title          |string   |not null             |
-|line           |string   |not null             |
+|image          |string   |not null             |
 |public         |boolean  |not null             |
 |created_at     |datetime |not null             |
 |updated_at     |datetime |not null             |
