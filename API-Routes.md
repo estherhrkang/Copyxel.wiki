@@ -1,18 +1,27 @@
 ## Auth
-- POST /api/auth/login - Log in a user
-- GET /api/auth/logout - Log out a user
-- POST /api/auth/signup - Sign up a user
-
-- DELETE /api/users/:id/session - Log out a user
-- GET /api/auth - Returns the information for the logged in user
+- [POST] /api/auth/login - Log in a user
+- [GET] /api/auth/logout - Log out a user
+- [POST] /api/auth/signup - Sign up a user
+?
+- [DELETE] /api/users/<user_id>/session - Log out a user
+- [GET] /api/auth - Returns the information for the logged in user
 
 ## Users
-- GET /api/users - Returns the information for all users
-- GET /api/users/:id - Returns the information for one user
+- [GET] /api/users - Get all users
+- [GET] /api/users/<user_id> - Get one user
+- [PUT] /api/users/<user_id> - Edit user's information
+- [DELETE] /api/users/<user_id> - Delete a user
+
+- [POST] /api/users/<user_id>/drawings - Create a drawing for a user
+- [GET] /api/users/<user_id>/drawings - Get all drawings by a user
+- [GET] /api/users/<user_id>/drawings/<drawing_id> - Get one drawing by a user
+- [PUT] /api/users/<user_id>/drawings/<drawing_id> - Edit a drawing of a user
+- [DELETE] /api/users/<user_id>/drawings/<drawing_id> - Delete a drawing of a user
+
+
 
 ## Drawings
-GET /api/drawings
-GET /api/drawings/:id
-POST /api/drawings
-DELETE /api/drawings/:id
+- [GET] /api/drawings - Get all drawings
+- [GET] /api/drawings/<drawing_id> - Get one drawing
+
 
