@@ -14,8 +14,7 @@
 |---------------|---------|---------------------|
 |id             |integer  |not null, primary key|
 |title          |string   |not null             |
-|image          |string   |not null             |
-|public         |boolean  |not null             |
+|rows           |string   |not null             |
 |date_created   |datetime |not null             |
 
 ## Favorites
