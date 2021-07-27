@@ -1,4 +1,4 @@
-[Database Schema](https://dbdiagram.io/d/60ff15b728da596eb54e2cac)
+## [Database Schema](https://dbdiagram.io/d/60ff15b728da596eb54e2cac)
 
 ## Users
 |column name    |data type|details              |
