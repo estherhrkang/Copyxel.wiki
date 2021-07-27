@@ -1,7 +1,7 @@
 ## Auth
+- [POST] /api/auth/signup - Sign up a user
 - [POST] /api/auth/login - Log in a user
 - [GET] /api/auth/logout - Log out a user
-- [POST] /api/auth/signup - Sign up a user
 
 ## Users
 - [GET] /api/users - Get all users
@@ -11,17 +11,17 @@
 
 ## Drawings
 - [GET] /api/drawings - Get all drawings
-- [GET] /api/drawings/<drawing_id> - Get one drawing
+- [GET] /api/drawings/<drawing_id> - Get a specific drawing
 
 - [POST] /api/users/<user_id>/drawings - Create a drawing for a user
 - [GET] /api/users/<user_id>/drawings - Get all drawings by a user
-- [GET] /api/users/<user_id>/drawings/<drawing_id> - Get one drawing by a user
-- [PUT] /api/users/<user_id>/drawings/<drawing_id> - Edit a drawing of a user
-- [DELETE] /api/users/<user_id>/drawings/<drawing_id> - Delete a drawing of a user
+- [GET] /api/users/<user_id>/drawings/<drawing_id> - Get a specific drawing by a user
+- [PUT] /api/users/<user_id>/drawings/<drawing_id> - Edit a specific drawing by a user
+- [DELETE] /api/users/<user_id>/drawings/<drawing_id> - Delete a specific drawing of a user
 
 ## Favorites
 - [GET] /api/users/<user_id>/drawings/favorites - Get all favorite drawings of a user
-- [GET] /api/users/<user_id>/drawings/favorites/<favorite_id> - Get one favorite drawing of a user
+- [GET] /api/users/<user_id>/drawings/favorites/<favorite_id> - Get a specific favorite drawing of a user
 
 
 
