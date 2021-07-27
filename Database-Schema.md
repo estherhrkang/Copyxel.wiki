@@ -35,6 +35,6 @@
 |column name    |data type|details              |
 |---------------|---------|---------------------|
 |id             |integer  |not null, primary key|
-|content        |string   |                     |
+|content        |string   |not null             |
 |user_id        |string   |not null, foreign key|
 |drawing_id     |string   |not null, foreign key|
