@@ -16,8 +16,7 @@
 |title          |string   |not null             |
 |image          |string   |not null             |
 |public         |boolean  |not null             |
-|created_at     |datetime |not null             |
-|updated_at     |datetime |not null             |
+|date_created   |datetime |not null             |
 
 ## Favorites
 |column name    |data type|details              |
