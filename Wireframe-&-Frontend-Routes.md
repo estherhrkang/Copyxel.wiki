@@ -1,8 +1,7 @@
 ## [Wireframe](https://app.mockplus.com/s/TI6vhbGG-Hw)
 
-## /drawing - Home/new drawing/results pages
-- [GET] /drawings
-- [GET] /drawings/:id
+## / - Home page showing all drawings
+- [GET] /
 
 ## /login - User/demo login page
 - [GET] /login
@@ -11,6 +10,13 @@
 ## /signup - New user signup page
 - [GET] /signup
 - [POST] /signup
+
+## /session - Session page
+- [GET] /drawings/:id
+- [POST] /drawings/:id
+
+## /results - Results page
+- [GET] /drawings/:id
 
 ## /user - User profile page
 - [GET] /user/:id
