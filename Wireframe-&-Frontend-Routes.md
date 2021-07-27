@@ -12,9 +12,9 @@
 - [POST] /signup
 
 ## /drawing - Drawing/results page
-- [GET] /drawings/:id
-- [POST] /drawings/:id
-- [GET] /drawings/:id/results
+- [GET] /drawing/:id
+- [POST] /drawing/:id
+- [GET] /drawing/:id/results
 
 ## /user - User profile page
 - [GET] /user/:id
