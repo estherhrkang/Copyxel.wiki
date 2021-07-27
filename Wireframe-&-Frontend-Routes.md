@@ -1,24 +1,19 @@
 ## [Wireframe](https://app.mockplus.com/s/TI6vhbGG-Hw)
 
-## Home page
+## /drawing - Home/new drawing/results pages
 - [GET] /drawings
+- [GET] /drawings/:id
 
-## User/demo login page
+## /login - User/demo login page
 - [GET] /login
 - [POST] /login
 
-## New user signup page
+## /signup - New user signup page
 - [GET] /signup
 - [POST] /signup
 
-## User profile page
+## /user - User profile page
 - [GET] /user/:id
 - [PUT] /user/:id
-
-## ```/favorites``` - Favorites page
-
-## ```/history``` - History page
-
-## ```/draw``` - New drawing page
-
-## ```/results``` - 
+- [GET] /user/:id/favorites
+- [GET] /user/:id/history
