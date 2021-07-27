@@ -17,8 +17,9 @@
 - [GET] /api/users/<user_id>/drawings/<drawing_id> - Get one drawing by a user
 - [PUT] /api/users/<user_id>/drawings/<drawing_id> - Edit a drawing of a user
 - [DELETE] /api/users/<user_id>/drawings/<drawing_id> - Delete a drawing of a user
-
-
+?
+- [GET] /api/users/<user_id>/drawings/favorites
+- [GET] /api/users/<user_id>/drawings/favorites/<favorite_id>
 
 ## Drawings
 - [GET] /api/drawings - Get all drawings
