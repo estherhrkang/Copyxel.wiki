@@ -11,12 +11,10 @@
 - [GET] /signup
 - [POST] /signup
 
-## /session - Session page
+## /drawing - Drawing/results page
 - [GET] /drawings/:id
 - [POST] /drawings/:id
-
-## /results - Results page
-- [GET] /drawings/:id
+- [GET] /drawings/:id/results
 
 ## /user - User profile page
 - [GET] /user/:id
