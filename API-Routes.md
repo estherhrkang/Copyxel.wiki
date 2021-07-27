@@ -2,9 +2,6 @@
 - [POST] /api/auth/login - Log in a user
 - [GET] /api/auth/logout - Log out a user
 - [POST] /api/auth/signup - Sign up a user
-?
-- [DELETE] /api/users/<user_id>/session - Log out a user
-- [GET] /api/auth - Returns the information for the logged in user
 
 ## Users
 - [GET] /api/users - Get all users
