@@ -14,7 +14,6 @@
 ## /drawing - Drawing/results page
 - [GET] /drawing/:id
 - [POST] /drawing/new
-- [POST] /drawing/:id
 - [GET] /drawing/:id/results
 
 ## /user - User profile page
