@@ -17,7 +17,7 @@
 |rows           |string   |not null             |
 |date_created   |datetime |not null             |
 
-## Favorites
+## Likes
 |column name    |data type|details              |
 |---------------|---------|---------------------|
 |user_id        |string   |not null, foreign key|
