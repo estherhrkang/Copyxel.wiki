@@ -19,5 +19,5 @@
 ## /user - User profile page
 - [GET] /user/:id
 - [PUT] /user/:id
-- [GET] /user/:id/favorites
+- [GET] /user/:id/likes
 - [GET] /user/:id/history
