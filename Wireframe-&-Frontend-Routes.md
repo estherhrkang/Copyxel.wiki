@@ -16,8 +16,8 @@
 - [POST] /drawing/new
 - [GET] /drawing/:id/results
 
-## /user - User profile page
-- [GET] /user/:id
-- [PUT] /user/:id
-- [GET] /user/:id/likes
-- [GET] /user/:id/history
+## /profile - User profile page
+- [GET] /profile/:id
+- [PUT] /profile/:id
+- [GET] /profile/:id/likes
+- [GET] /profile/:id/history
