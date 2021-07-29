@@ -18,15 +18,15 @@
 - [PUT] /api/users/<user_id>/drawings/<drawing_id> - Edit a specific drawing by a user
 - [DELETE] /api/users/<user_id>/drawings/<drawing_id> - Delete a specific drawing of a user
 
-## Favorites
-- [GET] /api/users/<user_id>/favorites - Get all favorite drawings of a user
+## Likes
+- [GET] /api/users/<user_id>/likes - Get all liked drawings of a user
 
 ## Comments
-- [POST] /api/drawings/<drawing_id>/comments
-- [GET] /api/drawings/<drawing_id>/comments
-- [GET] /api/drawings/<drawing_id>/comments/<comment_id>
-- [PUT] /api/drawings/<drawing_id>/comments/<comment_id>
-- [DELETE] /api/drawings/<drawing_id>/comments/<comment_id>
+- [POST] /api/drawings/<drawing_id>/comments - Create a comment for a drawing
+- [GET] /api/drawings/<drawing_id>/comments - Get all comments for a drawing
+- [GET] /api/drawings/<drawing_id>/comments/<comment_id> - Get a specific comment for a drawing
+- [PUT] /api/drawings/<drawing_id>/comments/<comment_id> - Edit a specific comment for a drawing
+- [DELETE] /api/drawings/<drawing_id>/comments/<comment_id> - Delete a specific comment for a drawing
 
 
 
