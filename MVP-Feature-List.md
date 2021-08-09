@@ -7,7 +7,7 @@
 2. Hosting on Heroku
 
 3. Drawings:
-- Logged in users can create or delete a drawing.
+- Logged in users can create and delete a drawing.
 - All users can view drawings.
 
 4. Favorites:
