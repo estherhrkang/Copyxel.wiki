@@ -10,7 +10,7 @@
 - Logged in users can create and delete a drawing.
 - All users can view drawings.
 
-4. Favorites:
+4. Likes (Favorites):
 - Logged in users can like or unlike a drawing.
 
 5. Comments:
