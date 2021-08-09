@@ -7,14 +7,11 @@
 2. Hosting on Heroku
 
 3. Drawings:
-- Logged in users can create a drawing.
-- Logged in users can delete a drawing.
-- Logged in users can mark their drawing as public or private.
-- All users can view drawings marked as public.
+- Logged in users can create or delete a drawing.
+- All users can view drawings.
 
 4. Favorites:
-- Logged in users can mark/unmark drawings as favorites.
+- Logged in users can like or unlike a drawing.
 
-5. Bonus Features:
-- Logged in users can upvote or downvote on a drawing.
+5. Comments:
 - Logged in users can create, edit, and delete a comment on a drawing.
