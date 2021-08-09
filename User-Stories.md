@@ -17,8 +17,8 @@
 - User can make the result be public or private.
 
 # Accounts Page
-## Favorites Page
-- User will see all the drawings the user has marked as favorite.
+## Likes Page
+- User will see all the drawings the user has marked as liked.
 ## History Page
 - User will see all the drawings the user has created.
 ## Profile Page
